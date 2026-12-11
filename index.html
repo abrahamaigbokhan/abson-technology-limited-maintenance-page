@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site Under Maintenance | Abson Technology Limited</title>
+  <meta name="description" content="Abson Technology Limited website is under scheduled maintenance. Call 0818 110 0227, chat with us on WhatsApp, or email info@absontechnologyltd.com. Open Monday to Friday, 9am to 5pm in Maitama, Abuja." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Abson Technology Limited","url":"https://absontechnologyltd.com/","email":"info@absontechnologyltd.com","telephone":"+2348181100227","address":{"@type":"PostalAddress","streetAddress":"5 Kwaji Close, Maitama","addressLocality":"Abuja","addressCountry":"NG"}}
+  </script>
+  <style>
+    :root{
+      --navy:#0a2472; --blue:#1446c4; --blue-dark:#0b1e5b;
+      --gold:#f5b301;
+      --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+      --card:#ffffff; --radius:16px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+      color:#fff; min-height:100vh;
+      display:flex; justify-content:center;
+      background:linear-gradient(135deg,#0a1c52 0%,#12307e 60%,#1446c4 100%);
+    }
+    body::before{
+      content:""; position:fixed; inset:0; pointer-events:none; opacity:.5;
+      background:
+        radial-gradient(600px 300px at 15% 10%,rgba(245,179,1,.14),transparent 60%),
+        radial-gradient(700px 380px at 90% 90%,rgba(255,255,255,.08),transparent 60%);
+    }
+    /* Full screen datacenter video behind everything. The dark overlay
+       keeps the page content readable while the motion stays visible. */
+    .bg-video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:#0a1c52}
+    .bg-overlay{position:fixed;inset:0;z-index:-1;pointer-events:none;
+      background:linear-gradient(135deg,rgba(10,28,82,.84) 0%,rgba(18,48,126,.78) 60%,rgba(20,70,196,.78) 100%)}
+    a{color:var(--blue);text-underline-offset:3px}
+    :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+    .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:12px 18px;z-index:200;border-radius:0 0 8px 0}
+    .skip:focus{left:0;color:#fff}
+    /* One flexbox shell holds header, main and footer, so all
+       three share the exact same left and right edge. */
+    .page{
+      position:relative;
+      display:flex; flex-direction:column;
+      width:min(1060px,100% - 2.5rem);
+      min-height:100vh;
+    }
+    header.top{background:#fff;padding:.8rem 0;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax)}
+    .brand{display:inline-block;text-decoration:none}
+    .site-logo{display:block;height:58px;width:auto;max-width:min(300px,70vw)}
+    main{flex:1;display:flex;align-items:center;padding:1rem 0 2.5rem}
+    .main-inner{width:100%}
+    .page-title{
+      display:flex;align-items:center;justify-content:center;gap:.75rem;
+      font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.15;letter-spacing:-.015em;
+      text-align:center;margin-bottom:2rem;
+    }
+    .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:stretch;width:100%}
+    .intro{display:flex;flex-direction:column;justify-content:center}
+    .pulse{width:12px;height:12px;border-radius:50%;background:var(--gold);flex:0 0 12px;animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(245,179,1,.55)}50%{box-shadow:0 0 0 8px rgba(245,179,1,0)}}
+    .intro h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.015em;margin-bottom:.9rem}
+    .intro h2 .accent{color:var(--gold)}
+    .lead{color:#dbe4ff;font-size:1.1rem;line-height:1.65;max-width:56ch;margin-bottom:1.5rem}
+    .cta-row{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:.9rem}
+    .btn{display:inline-block;padding:.85rem 1.5rem;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem}
+    .btn-gold{background:var(--gold);color:#1a1a1a}
+    .btn-gold:hover{background:#d99e00}
+    .btn-outline{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.45)}
+    .btn-outline:hover{background:rgba(255,255,255,.14)}
+    .note{font-size:.9rem;color:#c6d4ff}
+    .note a{color:#ffe9a8}
+    .card{
+      background:var(--card);color:var(--ink);border-radius:var(--radius);
+      padding:1.75rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+    }
+    .card h2{font-size:1.05rem;letter-spacing:.02em;margin-bottom:1rem;color:var(--blue-dark)}
+    .contact-list{list-style:none;display:grid;gap:.85rem;margin-bottom:1.25rem}
+    .contact-list li{display:flex;gap:.8rem;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+    .icon{width:40px;height:40px;border-radius:10px;flex:0 0 40px;display:flex;align-items:center;justify-content:center;font-size:1.15rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--navy),var(--blue))}
+    .icon svg{display:block;width:22px;height:22px}
+    .contact-list b{display:block;font-size:.95rem}
+    .contact-list span,.contact-list a{font-size:.92rem;color:var(--muted)}
+    .contact-list a{color:var(--blue);font-weight:600;word-break:break-all}
+    .hours{border-top:1px solid var(--line);padding-top:1rem;font-size:.88rem;color:var(--muted);line-height:1.6}
+    .hours strong{color:var(--ink)}
+    footer{padding:1.25rem 0 1.75rem;color:#c6d4ff;font-size:.85rem}
+    footer .row{display:flex;gap:.5rem 1.5rem;flex-wrap:wrap;justify-content:space-between}
+    footer a{color:#ffe9a8}
+    @media (max-width:860px){.grid{grid-template-columns:1fr}.site-logo{height:48px}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bg-video{display:none}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Background: datacenter timelapse, free clip from Mixkit (mixkit.co).
+       The navy gradient behind the video is the fallback if it cannot load. -->
+  <video class="bg-video" autoplay muted loop playsinline preload="auto" poster="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1920px-Virginia_Tech_-_data_center.jpg" aria-hidden="true" tabindex="-1">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-time-lapse-of-engineers-working-in-a-data-center-23380-large.mp4" type="video/mp4" />
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-bluish-data-center-hallway-23282-large.mp4" type="video/mp4" />
+  </video>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="https://absontechnologyltd.com/" aria-label="Abson Technology Limited, home">
+        <img class="site-logo" src="assets/logo.png" alt="Abson Technology Limited logo" width="321" height="131" />
+      </a>
+    </header>
+
+    <main id="main">
+      <div class="main-inner">
+      <h1 class="page-title"><span class="pulse" aria-hidden="true"></span> Scheduled Maintenance</h1>
+      <div class="grid">
+        <div class="intro">
+          <h2>We are improving our website. <span class="accent">Back shortly.</span></h2>
+          <p class="lead">Our site is under scheduled maintenance, so some pages may be unavailable. Our engineers are still reachable for support, quotes and urgent issues through any channel on this page.</p>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://wa.me/2348181100227?text=Hello%20Abson%20Technology%2C%20I%20need%20help%20with...">Chat on WhatsApp</a>
+            <button class="btn btn-outline" type="button" onclick="location.reload()">Try again</button>
+          </div>
+          <p class="note">Already a support client? Track your ticket at <a href="https://support.absontechnologyltd.com">support.absontechnologyltd.com</a>. We respond within 1 business day.</p>
+        </div>
+
+        <section class="card" aria-labelledby="contact-h">
+          <h2 id="contact-h">Contact our team</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><b>Call us</b><span><a href="tel:+2348181100227">0818 110 0227</a><br /><a href="tel:+2348135525211">0813 552 5211</a></span></div>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+              <div><b>Email</b><span>New enquiries: <a href="mailto:info@absontechnologyltd.com">info@absontechnologyltd.com</a><br />Existing clients: <a href="mailto:support@absontechnologyltd.com">support@absontechnologyltd.com</a></span></div>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><b>Visit us</b><span>5 Kwaji Close, Maitama, Abuja, Nigeria</span></div>
+            </li>
+          </ul>
+          <p class="hours"><strong>Hours:</strong> Monday to Friday, 9:00am to 5:00pm (WAT). Your information is never shared.</p>
+        </section>
+      </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="row">
+        <span>&copy; <span id="year">2026</span> Abson Technology Limited, Abuja, Nigeria</span>
+        <span><a href="mailto:info@absontechnologyltd.com">info@absontechnologyltd.com</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
